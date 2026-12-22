@@ -1,0 +1,112 @@
+{
+  "val_seqs": [
+    "01",
+    "16"
+  ],
+  "empty_xmls": [
+    [
+      "train",
+      "100030.jpg"
+    ],
+    [
+      "train",
+      "100033.jpg"
+    ]
+  ],
+  "bad_or_oob_count": 5,
+  "bad_or_oob_samples": [
+    [
+      "train",
+      "020118.jpg",
+      [
+        1025.0,
+        249.0,
+        1025.0,
+        250.0
+      ],
+      [
+        1280,
+        1024
+      ]
+    ],
+    [
+      "train",
+      "020236.jpg",
+      [
+        1103.0,
+        325.0,
+        1103.0,
+        326.0
+      ],
+      [
+        1280,
+        1024
+      ]
+    ],
+    [
+      "train",
+      "090437.jpg",
+      [
+        74.0,
+        863.0,
+        74.0,
+        870.0
+      ],
+      [
+        1280,
+        1024
+      ]
+    ],
+    [
+      "train",
+      "091180.jpg",
+      [
+        404.0,
+        290.0,
+        404.0,
+        291.0
+      ],
+      [
+        1280,
+        1024
+      ]
+    ],
+    [
+      "train",
+      "170350.jpg",
+      [
+        695.0,
+        950.0,
+        695.0,
+        957.0
+      ],
+      [
+        1280,
+        1024
+      ]
+    ]
+  ],
+  "splits": {
+    "train_sub": {
+      "n_images": 10861,
+      "n_annotations": 30462,
+      "clamped_boxes": 0,
+      "dropped_invalid_boxes": 5,
+      "json_path": "./annotations/llvip/instances_train_sub.json"
+    },
+    "val_sub": {
+      "n_images": 1164,
+      "n_annotations": 3668,
+      "clamped_boxes": 0,
+      "dropped_invalid_boxes": 0,
+      "json_path": "./annotations/llvip/instances_val_sub.json"
+    },
+    "test": {
+      "n_images": 3463,
+      "n_annotations": 8302,
+      "clamped_boxes": 0,
+      "dropped_invalid_boxes": 0,
+      "json_path": "./annotations/llvip/instances_test.json"
+    }
+  }
+}

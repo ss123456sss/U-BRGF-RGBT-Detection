@@ -1,0 +1,24 @@
+# Model checkpoints & large binaries
+*.pth
+*.pt
+*.onnx
+*.engine
+*.zip
+*.tar.gz
+
+# Datasets & caches
+data/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Generated outputs from reproduce script
+reproduce/generated_tables/
+reproduce/generated_figures/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,55 @@
+{
+  "dataset": "m3fd",
+  "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_m3fd_concat_amda.yml",
+  "gt_file": "./annotations/m3fd/instances_val_sub.json",
+  "ckpts": {
+    "best": {
+      "checkpoint": "./outputs/deim_dfine_s_m3fd_concat_amda_36e/best_stg1.pth",
+      "gamma": null,
+      "modes": {
+        "clean": {
+          "metrics": {
+            "AP": 0.370813,
+            "AP50": 0.598686,
+            "AP75": 0.378372,
+            "APs": 0.140431,
+            "APm": 0.450383,
+            "APl": 0.646754,
+            "AR100": 0.575314
+          },
+          "num_preds": 134997,
+          "elapsed_s": 9.5,
+          "gates": null
+        },
+        "rgb_zero": {
+          "metrics": {
+            "AP": 0.227056,
+            "AP50": 0.377458,
+            "AP75": 0.238784,
+            "APs": 0.060687,
+            "APm": 0.262854,
+            "APl": 0.496545,
+            "AR100": 0.413378
+          },
+          "num_preds": 134990,
+          "elapsed_s": 8.72,
+          "gates": null
+        },
+        "ir_zero": {
+          "metrics": {
+            "AP": 0.331822,
+            "AP50": 0.548925,
+            "AP75": 0.344401,
+            "APs": 0.12974,
+            "APm": 0.391041,
+            "APl": 0.597657,
+            "AR100": 0.535106
+          },
+          "num_preds": 134982,
+          "elapsed_s": 8.65,
+          "gates": null
+        }
+      }
+    }
+  }
+}

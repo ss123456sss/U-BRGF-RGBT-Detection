@@ -1,0 +1,425 @@
+{
+  "dataset": "m3fd",
+  "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_m3fd_ubrgf_noumod.yml",
+  "gt_file": "./annotations/m3fd/instances_val_sub.json",
+  "ckpts": {
+    "best": {
+      "checkpoint": "./outputs/deim_dfine_s_m3fd_ubrgf_noumod_36e/best_stg2.pth",
+      "gamma": {
+        "S3": {
+          "abs_mean": 0.25977,
+          "abs_max": 0.32079,
+          "mean": 0.25977
+        },
+        "S4": {
+          "abs_mean": 0.26762,
+          "abs_max": 0.32324,
+          "mean": 0.26762
+        },
+        "S5": {
+          "abs_mean": 0.21632,
+          "abs_max": 0.24798,
+          "mean": 0.21632
+        }
+      },
+      "modes": {
+        "clean": {
+          "metrics": {
+            "AP": 0.378814,
+            "AP50": 0.604266,
+            "AP75": 0.402122,
+            "APs": 0.165947,
+            "APm": 0.443949,
+            "APl": 0.697304,
+            "AR100": 0.581176
+          },
+          "num_preds": 135000,
+          "elapsed_s": 8.94,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.6538,
+                "alpha_ir": 0.3462
+              },
+              "S4": {
+                "alpha_rgb": 0.4579,
+                "alpha_ir": 0.5421
+              },
+              "S5": {
+                "alpha_rgb": 0.688,
+                "alpha_ir": 0.312
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.7207,
+                  "alpha_ir": 0.2793
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.7094,
+                  "alpha_ir": 0.2906
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.7443,
+                  "alpha_ir": 0.2557
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.6788,
+                  "alpha_ir": 0.3212
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.6994,
+                  "alpha_ir": 0.3006
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.6867,
+                  "alpha_ir": 0.3133
+                }
+              },
+              "S4": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.5697,
+                  "alpha_ir": 0.4303
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.6267,
+                  "alpha_ir": 0.3733
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.5244,
+                  "alpha_ir": 0.4756
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.6135,
+                  "alpha_ir": 0.3865
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.5395,
+                  "alpha_ir": 0.4605
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.5807,
+                  "alpha_ir": 0.4193
+                }
+              },
+              "S5": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.592,
+                  "alpha_ir": 0.408
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.552,
+                  "alpha_ir": 0.448
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.7181,
+                  "alpha_ir": 0.2819
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.5891,
+                  "alpha_ir": 0.4109
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.619,
+                  "alpha_ir": 0.381
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.5999,
+                  "alpha_ir": 0.4001
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.8588,
+            "S4": 0.9298,
+            "S5": 0.7395
+          }
+        },
+        "rgb_zero": {
+          "metrics": {
+            "AP": 0.178411,
+            "AP50": 0.326852,
+            "AP75": 0.178023,
+            "APs": 0.065322,
+            "APm": 0.224762,
+            "APl": 0.481231,
+            "AR100": 0.43039
+          },
+          "num_preds": 135000,
+          "elapsed_s": 8.39,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.5243,
+                "alpha_ir": 0.4757
+              },
+              "S4": {
+                "alpha_rgb": 0.305,
+                "alpha_ir": 0.695
+              },
+              "S5": {
+                "alpha_rgb": 0.3389,
+                "alpha_ir": 0.6611
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.3671,
+                  "alpha_ir": 0.6329
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.3349,
+                  "alpha_ir": 0.6651
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.3367,
+                  "alpha_ir": 0.6633
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.3547,
+                  "alpha_ir": 0.6453
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.3046,
+                  "alpha_ir": 0.6954
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.3377,
+                  "alpha_ir": 0.6623
+                }
+              },
+              "S4": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.2376,
+                  "alpha_ir": 0.7624
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.2315,
+                  "alpha_ir": 0.7685
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.2624,
+                  "alpha_ir": 0.7376
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.2448,
+                  "alpha_ir": 0.7552
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.2476,
+                  "alpha_ir": 0.7524
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.2386,
+                  "alpha_ir": 0.7614
+                }
+              },
+              "S5": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.098,
+                  "alpha_ir": 0.902
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.0633,
+                  "alpha_ir": 0.9367
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.1176,
+                  "alpha_ir": 0.8824
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.0816,
+                  "alpha_ir": 0.9184
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.093,
+                  "alpha_ir": 0.907
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.0857,
+                  "alpha_ir": 0.9143
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.917,
+            "S4": 0.8079,
+            "S5": 0.6201
+          }
+        },
+        "ir_zero": {
+          "metrics": {
+            "AP": 0.353739,
+            "AP50": 0.581183,
+            "AP75": 0.371043,
+            "APs": 0.14243,
+            "APm": 0.398091,
+            "APl": 0.673671,
+            "AR100": 0.541541
+          },
+          "num_preds": 135000,
+          "elapsed_s": 8.32,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.7428,
+                "alpha_ir": 0.2572
+              },
+              "S4": {
+                "alpha_rgb": 0.5691,
+                "alpha_ir": 0.4309
+              },
+              "S5": {
+                "alpha_rgb": 0.8396,
+                "alpha_ir": 0.1604
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.8379,
+                  "alpha_ir": 0.1621
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.8509,
+                  "alpha_ir": 0.1491
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.8451,
+                  "alpha_ir": 0.1549
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.8405,
+                  "alpha_ir": 0.1595
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.8422,
+                  "alpha_ir": 0.1578
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.8287,
+                  "alpha_ir": 0.1713
+                }
+              },
+              "S4": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.7281,
+                  "alpha_ir": 0.2719
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.7906,
+                  "alpha_ir": 0.2094
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.6711,
+                  "alpha_ir": 0.3289
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.7901,
+                  "alpha_ir": 0.2099
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.6944,
+                  "alpha_ir": 0.3056
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.7485,
+                  "alpha_ir": 0.2515
+                }
+              },
+              "S5": {
+                "Bus": {
+                  "count": 152,
+                  "alpha_rgb": 0.9157,
+                  "alpha_ir": 0.0843
+                },
+                "Car": {
+                  "count": 3092,
+                  "alpha_rgb": 0.9225,
+                  "alpha_ir": 0.0775
+                },
+                "Lamp": {
+                  "count": 228,
+                  "alpha_rgb": 0.9464,
+                  "alpha_ir": 0.0536
+                },
+                "Motorcycle": {
+                  "count": 87,
+                  "alpha_rgb": 0.9215,
+                  "alpha_ir": 0.0785
+                },
+                "People": {
+                  "count": 951,
+                  "alpha_rgb": 0.9248,
+                  "alpha_ir": 0.0752
+                },
+                "Truck": {
+                  "count": 147,
+                  "alpha_rgb": 0.9179,
+                  "alpha_ir": 0.0821
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.7417,
+            "S4": 0.9014,
+            "S5": 0.4942
+          }
+        }
+      }
+    }
+  }
+}

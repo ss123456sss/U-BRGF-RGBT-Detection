@@ -1,0 +1,101 @@
+{
+  "dataset": "M3FD",
+  "split_protocol": "M3FD-zxSplit (2905 train / 1295 test) + contiguous-segment val_sub",
+  "data_root": "./data/M3FD",
+  "total_pairs": 4200,
+  "file_extensions": {
+    ".png|.png": 4200
+  },
+  "resolutions": {
+    "1024x768": 3926,
+    "480x360": 34,
+    "800x480": 36,
+    "440x320": 32,
+    "440x280": 16,
+    "400x280": 23,
+    "780x420": 41,
+    "740x400": 43,
+    "880x520": 49
+  },
+  "size_mismatches": 0,
+  "filtered_bad_boxes": 0,
+  "categories": [
+    {
+      "id": 0,
+      "name": "People",
+      "supercategory": "person"
+    },
+    {
+      "id": 1,
+      "name": "Car",
+      "supercategory": "vehicle"
+    },
+    {
+      "id": 2,
+      "name": "Bus",
+      "supercategory": "vehicle"
+    },
+    {
+      "id": 3,
+      "name": "Motorcycle",
+      "supercategory": "vehicle"
+    },
+    {
+      "id": 4,
+      "name": "Lamp",
+      "supercategory": "traffic"
+    },
+    {
+      "id": 5,
+      "name": "Truck",
+      "supercategory": "vehicle"
+    }
+  ],
+  "num_contiguous_train_segments": 73,
+  "val_segment_indices": [
+    21,
+    41,
+    66
+  ],
+  "splits": {
+    "train_sub": {
+      "num_images": 2455,
+      "num_annotations": 19396,
+      "empty_images": 0,
+      "class_counts": {
+        "People": 6960,
+        "Car": 9879,
+        "Bus": 385,
+        "Motorcycle": 315,
+        "Lamp": 1356,
+        "Truck": 501
+      }
+    },
+    "val_sub": {
+      "num_images": 450,
+      "num_annotations": 4657,
+      "empty_images": 0,
+      "class_counts": {
+        "People": 951,
+        "Car": 3092,
+        "Bus": 152,
+        "Motorcycle": 87,
+        "Lamp": 228,
+        "Truck": 147
+      }
+    },
+    "test": {
+      "num_images": 1295,
+      "num_annotations": 10355,
+      "empty_images": 0,
+      "class_counts": {
+        "People": 3567,
+        "Car": 5325,
+        "Bus": 163,
+        "Motorcycle": 119,
+        "Lamp": 821,
+        "Truck": 360
+      }
+    }
+  }
+}

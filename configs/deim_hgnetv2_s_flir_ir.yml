@@ -1,0 +1,57 @@
+__include__: [
+  './deim_hgnetv2_s_coco.yml'
+]
+
+output_dir: ./outputs/deim_dfine_s_flir_ir_30e
+
+num_classes: 3
+remap_mscoco_category: False
+
+epoches: 30
+warmup_iter: 150
+flat_epoch: 15
+no_aug_epoch: 5
+checkpoint_freq: 15
+
+optimizer:
+  type: AdamW
+  params:
+    - params: '^(?=.*backbone)(?!.*bn).*$'
+      lr: 0.0001
+    - params: '^(?=.*(?:norm|bn)).*$'
+      weight_decay: 0.
+  lr: 0.0002
+  betas: [0.9, 0.999]
+  weight_decay: 0.0001
+
+HybridEncoder:
+  use_freq_gate: False
+  use_patch_proto: False
+
+DFINETransformer:
+  use_proto_res: False
+
+DEIMCriterion:
+  proto_loss_weight: 0.0
+  cls_proto_weight: 0.0
+  patch_proto_weight: 0.0
+
+train_dataloader:
+  dataset:
+    img_folder: ./data/FLIR_Aligned/infrared/train
+    ann_file: ./annotations/flir/instances_train_sub.json
+    transforms:
+      policy:
+        epoch: [2, 15, 25]
+  collate_fn:
+    mixup_epochs: [2, 15]
+    stop_epoch: 25
+  total_batch_size: 32
+  num_workers: 8
+
+val_dataloader:
+  dataset:
+    img_folder: ./data/FLIR_Aligned/infrared/train
+    ann_file: ./annotations/flir/instances_val_sub.json
+  total_batch_size: 32
+  num_workers: 8

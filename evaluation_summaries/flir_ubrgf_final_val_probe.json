@@ -1,0 +1,290 @@
+{
+  "dataset": "flir_aligned",
+  "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_flir_ubrgf_final.yml",
+  "gt_file": "./annotations/flir/instances_val_sub.json",
+  "ckpts": {
+    "best": {
+      "checkpoint": "./outputs/deim_dfine_s_flir_ubrgf_final_30e/best_stg1.pth",
+      "gamma": {
+        "S3": {
+          "abs_mean": 0.27147,
+          "abs_max": 0.33359,
+          "mean": 0.27147
+        },
+        "S4": {
+          "abs_mean": 0.25371,
+          "abs_max": 0.30279,
+          "mean": 0.25371
+        },
+        "S5": {
+          "abs_mean": 0.20389,
+          "abs_max": 0.23638,
+          "mean": 0.20389
+        }
+      },
+      "modes": {
+        "clean": {
+          "metrics": {
+            "AP": 0.438532,
+            "AP50": 0.823052,
+            "AP75": 0.389119,
+            "APs": 0.342298,
+            "APm": 0.578556,
+            "APl": 0.76125,
+            "AR100": 0.597836
+          },
+          "num_preds": 150000,
+          "elapsed_s": 8.6,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.2376,
+                "alpha_ir": 0.7624
+              },
+              "S4": {
+                "alpha_rgb": 0.377,
+                "alpha_ir": 0.623
+              },
+              "S5": {
+                "alpha_rgb": 0.3305,
+                "alpha_ir": 0.6695
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.2345,
+                  "alpha_ir": 0.7655
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.2646,
+                  "alpha_ir": 0.7354
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.2331,
+                  "alpha_ir": 0.7669
+                }
+              },
+              "S4": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.3552,
+                  "alpha_ir": 0.6448
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.4051,
+                  "alpha_ir": 0.5949
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.3837,
+                  "alpha_ir": 0.6163
+                }
+              },
+              "S5": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.308,
+                  "alpha_ir": 0.692
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.427,
+                  "alpha_ir": 0.573
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.3703,
+                  "alpha_ir": 0.6297
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.7072,
+            "S4": 0.9055,
+            "S5": 0.7839
+          }
+        },
+        "rgb_zero": {
+          "metrics": {
+            "AP": 0.425816,
+            "AP50": 0.801554,
+            "AP75": 0.370184,
+            "APs": 0.332964,
+            "APm": 0.561959,
+            "APl": 0.722437,
+            "AR100": 0.587312
+          },
+          "num_preds": 150000,
+          "elapsed_s": 7.26,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.2156,
+                "alpha_ir": 0.7844
+              },
+              "S4": {
+                "alpha_rgb": 0.3531,
+                "alpha_ir": 0.6469
+              },
+              "S5": {
+                "alpha_rgb": 0.2303,
+                "alpha_ir": 0.7697
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.1935,
+                  "alpha_ir": 0.8065
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.2287,
+                  "alpha_ir": 0.7713
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.1987,
+                  "alpha_ir": 0.8013
+                }
+              },
+              "S4": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.2253,
+                  "alpha_ir": 0.7747
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.2572,
+                  "alpha_ir": 0.7428
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.2423,
+                  "alpha_ir": 0.7577
+                }
+              },
+              "S5": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.0263,
+                  "alpha_ir": 0.9737
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.0428,
+                  "alpha_ir": 0.9572
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.0414,
+                  "alpha_ir": 0.9586
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.6692,
+            "S4": 0.8748,
+            "S5": 0.5948
+          }
+        },
+        "ir_zero": {
+          "metrics": {
+            "AP": 0.12397,
+            "AP50": 0.380614,
+            "AP75": 0.0482,
+            "APs": 0.076042,
+            "APm": 0.211423,
+            "APl": 0.300551,
+            "AR100": 0.283231
+          },
+          "num_preds": 150000,
+          "elapsed_s": 7.09,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.4956,
+                "alpha_ir": 0.5044
+              },
+              "S4": {
+                "alpha_rgb": 0.5054,
+                "alpha_ir": 0.4946
+              },
+              "S5": {
+                "alpha_rgb": 0.723,
+                "alpha_ir": 0.277
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.5719,
+                  "alpha_ir": 0.4281
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.5614,
+                  "alpha_ir": 0.4386
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.5638,
+                  "alpha_ir": 0.4362
+                }
+              },
+              "S4": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.6641,
+                  "alpha_ir": 0.3359
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.6867,
+                  "alpha_ir": 0.3133
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.6823,
+                  "alpha_ir": 0.3177
+                }
+              },
+              "S5": {
+                "bicycle": {
+                  "count": 181,
+                  "alpha_rgb": 0.9388,
+                  "alpha_ir": 0.0612
+                },
+                "car": {
+                  "count": 2798,
+                  "alpha_rgb": 0.9424,
+                  "alpha_ir": 0.0576
+                },
+                "person": {
+                  "count": 1299,
+                  "alpha_rgb": 0.9353,
+                  "alpha_ir": 0.0647
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.9618,
+            "S4": 0.943,
+            "S5": 0.6495
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "source_root": "<DATASET_ROOT>/FLIR-align-3class_clean",
+  "symlink_root": "./data/FLIR_Aligned",
+  "annotation_dir": "./annotations/flir",
+  "split_rule": "Official FLIR-align-3class_clean test (1,013) untouched; last 500 contiguous sorted train frames held out as val_sub.",
+  "categories": [
+    {
+      "id": 0,
+      "name": "person",
+      "supercategory": "object"
+    },
+    {
+      "id": 1,
+      "name": "car",
+      "supercategory": "object"
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "supercategory": "object"
+    }
+  ],
+  "disjoint_assertions": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "splits": {
+    "train_sub": {
+      "num_images": 3629,
+      "num_annotations": 27881,
+      "first_file": "FLIR_00002_PreviewData_day.jpg",
+      "last_file": "FLIR_06627_PreviewData_day.jpg",
+      "per_category": {
+        "person": 7688,
+        "car": 17808,
+        "bicycle": 2385
+      },
+      "skipped_tiny_or_invalid_boxes": 0,
+      "invalid_category_boxes": 0
+    },
+    "val_sub": {
+      "num_images": 500,
+      "num_annotations": 4278,
+      "first_file": "FLIR_06628_PreviewData_day.jpg",
+      "last_file": "FLIR_08859_PreviewData_day.jpg",
+      "per_category": {
+        "person": 1299,
+        "car": 2798,
+        "bicycle": 181
+      },
+      "skipped_tiny_or_invalid_boxes": 0,
+      "invalid_category_boxes": 0
+    },
+    "test": {
+      "num_images": 1013,
+      "num_annotations": 8588,
+      "first_file": "FLIR_08864_PreviewData.jpg",
+      "last_file": "FLIR_10227_PreviewData.jpg",
+      "per_category": {
+        "person": 4106,
+        "car": 4123,
+        "bicycle": 359
+      },
+      "skipped_tiny_or_invalid_boxes": 0,
+      "invalid_category_boxes": 0
+    }
+  }
+}

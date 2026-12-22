@@ -1,0 +1,95 @@
+__include__: [
+  './deim_hgnetv2_s_coco.yml'
+]
+
+output_dir: ./outputs/deim_dfine_s_m3fd_rgbt_add_36e
+
+num_classes: 6
+remap_mscoco_category: False
+
+epoches: 36
+warmup_iter: 150
+flat_epoch: 18
+no_aug_epoch: 6
+checkpoint_freq: 18
+
+DEIM:
+  backbone: DualHGNetv2
+
+DualHGNetv2:
+  name: 'B0'
+  return_idx: [1, 2, 3]
+  freeze_at: -1
+  freeze_norm: False
+  use_lab: True
+  pretrained: False
+  fusion_type: 'add'
+
+optimizer:
+  type: AdamW
+  params:
+    - params: '^(?=.*backbone)(?!.*(?:bn|fusion)).*$'
+      lr: 0.0001
+    - params: '^(?=.*(?:norm|bn)).*$'
+      weight_decay: 0.
+  lr: 0.0002
+  betas: [0.9, 0.999]
+  weight_decay: 0.0001
+
+HybridEncoder:
+  use_freq_gate: False
+  use_patch_proto: False
+
+DFINETransformer:
+  use_proto_res: False
+
+DEIMCriterion:
+  proto_loss_weight: 0.0
+  cls_proto_weight: 0.0
+  patch_proto_weight: 0.0
+
+train_dataloader:
+  dataset:
+    type: CocoRGBTDetection
+    img_folder: ./data/M3FD/vi
+    ir_folder: ./data/M3FD/ir
+    ann_file: ./annotations/m3fd/instances_train_sub.json
+    return_masks: False
+    transforms:
+      type: Compose
+      ops:
+        - {type: MosaicRGBT, output_size: 320, rotation_range: 10, translation_range: [0.1, 0.1], scaling_range: [0.5, 1.5], probability: 1.0, fill_value: 0, use_cache: False, max_cached_images: 50, random_pop: True}
+        - {type: RandomPhotometricDistortRGBT, p: 0.5, ir_brightness: 0.3, ir_contrast: 0.3}
+        - {type: RandomZoomOut, fill: 0}
+        - {type: RandomIoUCrop, p: 0.8}
+        - {type: SanitizeBoundingBoxes, min_size: 1}
+        - {type: RandomHorizontalFlip}
+        - {type: Resize, size: [640, 640]}
+        - {type: SanitizeBoundingBoxes, min_size: 1}
+        - {type: ConvertPILImageRGBT, dtype: 'float32', scale: True}
+        - {type: ConvertBoxes, fmt: 'cxcywh', normalize: True}
+      policy:
+        name: stop_epoch
+        epoch: [2, 18, 30]
+        ops: ['MosaicRGBT', 'RandomPhotometricDistortRGBT', 'RandomZoomOut', 'RandomIoUCrop']
+      mosaic_prob: 0.5
+  collate_fn:
+    mixup_epochs: [2, 18]
+    stop_epoch: 30
+  total_batch_size: 32
+  num_workers: 8
+
+val_dataloader:
+  dataset:
+    type: CocoRGBTDetection
+    img_folder: ./data/M3FD/vi
+    ir_folder: ./data/M3FD/ir
+    ann_file: ./annotations/m3fd/instances_val_sub.json
+    return_masks: False
+    transforms:
+      type: Compose
+      ops:
+        - {type: Resize, size: [640, 640]}
+        - {type: ConvertPILImageRGBT, dtype: 'float32', scale: True}
+  total_batch_size: 32
+  num_workers: 8

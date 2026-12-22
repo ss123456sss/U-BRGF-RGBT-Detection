@@ -1,0 +1,395 @@
+{
+  "dataset": "llvip",
+  "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_llvip_ubrgf_final_s42.yml",
+  "gt_file": "./annotations/llvip/instances_val_sub.json",
+  "ckpts": {
+    "best": {
+      "checkpoint": "./outputs/deim_dfine_s_llvip_ubrgf_final_s42_24e/best_stg1.pth",
+      "gamma": {
+        "S3": {
+          "abs_mean": 0.23298,
+          "abs_max": 0.26247,
+          "mean": 0.23298
+        },
+        "S4": {
+          "abs_mean": 0.22684,
+          "abs_max": 0.25373,
+          "mean": 0.22684
+        },
+        "S5": {
+          "abs_mean": 0.21167,
+          "abs_max": 0.23474,
+          "mean": 0.21167
+        }
+      },
+      "logit_scale_exp": {},
+      "modes": {
+        "clean": {
+          "metrics": {
+            "AP": 0.601713,
+            "AP50": 0.958873,
+            "AP75": 0.679242,
+            "APs": -1.0,
+            "APm": 0.373399,
+            "APl": 0.613415,
+            "AR100": 0.740594
+          },
+          "num_preds": 349194,
+          "elapsed_s": 17.24,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.3967,
+                "alpha_ir": 0.6033
+              },
+              "S4": {
+                "alpha_rgb": 0.4426,
+                "alpha_ir": 0.5574
+              },
+              "S5": {
+                "alpha_rgb": 0.4612,
+                "alpha_ir": 0.5388
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.2426,
+                  "alpha_ir": 0.7574
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.3387,
+                  "alpha_ir": 0.6613
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.3697,
+                  "alpha_ir": 0.6303
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.9029,
+            "S4": 0.9531,
+            "S5": 0.8885
+          }
+        },
+        "rgb_zero": {
+          "metrics": {
+            "AP": 0.585071,
+            "AP50": 0.950321,
+            "AP75": 0.649846,
+            "APs": -1.0,
+            "APm": 0.341778,
+            "APl": 0.597739,
+            "AR100": 0.71952
+          },
+          "num_preds": 349199,
+          "elapsed_s": 15.08,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.4019,
+                "alpha_ir": 0.5981
+              },
+              "S4": {
+                "alpha_rgb": 0.4242,
+                "alpha_ir": 0.5758
+              },
+              "S5": {
+                "alpha_rgb": 0.314,
+                "alpha_ir": 0.686
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.198,
+                  "alpha_ir": 0.802
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.2372,
+                  "alpha_ir": 0.7628
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.0864,
+                  "alpha_ir": 0.9136
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.9012,
+            "S4": 0.9283,
+            "S5": 0.7685
+          }
+        },
+        "ir_zero": {
+          "metrics": {
+            "AP": 0.455545,
+            "AP50": 0.878899,
+            "AP75": 0.398001,
+            "APs": -1.0,
+            "APm": 0.23663,
+            "APl": 0.469082,
+            "AR100": 0.600981
+          },
+          "num_preds": 349200,
+          "elapsed_s": 16.2,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.6112,
+                "alpha_ir": 0.3888
+              },
+              "S4": {
+                "alpha_rgb": 0.5791,
+                "alpha_ir": 0.4209
+              },
+              "S5": {
+                "alpha_rgb": 0.6619,
+                "alpha_ir": 0.3381
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.6624,
+                  "alpha_ir": 0.3376
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.7042,
+                  "alpha_ir": 0.2958
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.8953,
+                  "alpha_ir": 0.1047
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.934,
+            "S4": 0.9422,
+            "S5": 0.7914
+          }
+        }
+      }
+    },
+    "last": {
+      "checkpoint": "./outputs/deim_dfine_s_llvip_ubrgf_final_s42_24e/last.pth",
+      "gamma": {
+        "S3": {
+          "abs_mean": 0.25415,
+          "abs_max": 0.30807,
+          "mean": 0.25415
+        },
+        "S4": {
+          "abs_mean": 0.25405,
+          "abs_max": 0.30376,
+          "mean": 0.25405
+        },
+        "S5": {
+          "abs_mean": 0.22513,
+          "abs_max": 0.26191,
+          "mean": 0.22513
+        }
+      },
+      "logit_scale_exp": {},
+      "modes": {
+        "clean": {
+          "metrics": {
+            "AP": 0.580102,
+            "AP50": 0.967102,
+            "AP75": 0.618195,
+            "APs": -1.0,
+            "APm": 0.306661,
+            "APl": 0.594495,
+            "AR100": 0.738004
+          },
+          "num_preds": 348974,
+          "elapsed_s": 15.75,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.2926,
+                "alpha_ir": 0.7074
+              },
+              "S4": {
+                "alpha_rgb": 0.4758,
+                "alpha_ir": 0.5242
+              },
+              "S5": {
+                "alpha_rgb": 0.4306,
+                "alpha_ir": 0.5694
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.2451,
+                  "alpha_ir": 0.7549
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.3759,
+                  "alpha_ir": 0.6241
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.3185,
+                  "alpha_ir": 0.6815
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.7909,
+            "S4": 0.9607,
+            "S5": 0.9126
+          }
+        },
+        "rgb_zero": {
+          "metrics": {
+            "AP": 0.571031,
+            "AP50": 0.955556,
+            "AP75": 0.602526,
+            "APs": -1.0,
+            "APm": 0.319001,
+            "APl": 0.584876,
+            "AR100": 0.733779
+          },
+          "num_preds": 349091,
+          "elapsed_s": 15.87,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.2948,
+                "alpha_ir": 0.7052
+              },
+              "S4": {
+                "alpha_rgb": 0.4065,
+                "alpha_ir": 0.5935
+              },
+              "S5": {
+                "alpha_rgb": 0.2783,
+                "alpha_ir": 0.7217
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.2104,
+                  "alpha_ir": 0.7896
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.2742,
+                  "alpha_ir": 0.7258
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.1526,
+                  "alpha_ir": 0.8474
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.7951,
+            "S4": 0.9282,
+            "S5": 0.7432
+          }
+        },
+        "ir_zero": {
+          "metrics": {
+            "AP": 0.480307,
+            "AP50": 0.930059,
+            "AP75": 0.412891,
+            "APs": -1.0,
+            "APm": 0.264523,
+            "APl": 0.493064,
+            "AR100": 0.620965
+          },
+          "num_preds": 349196,
+          "elapsed_s": 15.16,
+          "gates": {
+            "global": {
+              "S3": {
+                "alpha_rgb": 0.6294,
+                "alpha_ir": 0.3706
+              },
+              "S4": {
+                "alpha_rgb": 0.7352,
+                "alpha_ir": 0.2648
+              },
+              "S5": {
+                "alpha_rgb": 0.7797,
+                "alpha_ir": 0.2203
+              }
+            },
+            "per_class_roi": {
+              "S3": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.6628,
+                  "alpha_ir": 0.3372
+                }
+              },
+              "S4": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.7765,
+                  "alpha_ir": 0.2235
+                }
+              },
+              "S5": {
+                "person": {
+                  "count": 3668,
+                  "alpha_rgb": 0.8193,
+                  "alpha_ir": 0.1807
+                }
+              }
+            }
+          },
+          "u_mean": {
+            "S3": 0.9209,
+            "S4": 0.7572,
+            "S5": 0.646
+          }
+        }
+      }
+    }
+  }
+}

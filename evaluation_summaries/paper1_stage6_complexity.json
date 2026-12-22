@@ -1,0 +1,245 @@
+{
+  "protocol": "cpu_deploy_complexity_bs1_640x640_subprocess_isolated",
+  "models": {
+    "M3FD_CBAM-Gate": {
+      "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_m3fd_cbam_gate.yml",
+      "input_shape": [
+        1,
+        6,
+        640,
+        640
+      ],
+      "scope": "deploy_model_forward_only_excludes_postprocessor_and_io",
+      "train_params": 13156002,
+      "train_params_m": 13.156,
+      "deploy_params": 13109652,
+      "deploy_params_m": 13.1097,
+      "total_flops_flopcounter": 32235175232,
+      "gflops_flopcounter": 32.2352,
+      "gmacs_half_flopcounter": 16.1176,
+      "fusion_signature_train": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          false,
+          false,
+          false
+        ],
+        "use_hf": [
+          false,
+          false,
+          false
+        ],
+        "use_u_comp": [
+          false,
+          false,
+          false
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "fusion_signature_deploy": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          false,
+          false,
+          false
+        ],
+        "use_hf": [
+          false,
+          false,
+          false
+        ],
+        "use_u_comp": [
+          false,
+          false,
+          false
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "thop": {
+        "gmacs": 16.2901,
+        "gflops_2x": 32.5802,
+        "params_m": 13.1097
+      }
+    },
+    "M3FD_CFT-8x8": {
+      "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_m3fd_cft8x8.yml",
+      "input_shape": [
+        1,
+        6,
+        640,
+        640
+      ],
+      "scope": "deploy_model_forward_only_excludes_postprocessor_and_io",
+      "train_params": 16381641,
+      "train_params_m": 16.3816,
+      "deploy_params": 16335291,
+      "deploy_params_m": 16.3353,
+      "total_flops_flopcounter": 33399373312,
+      "gflops_flopcounter": 33.3994,
+      "gmacs_half_flopcounter": 16.6997,
+      "fusion_signature_train": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          false,
+          false,
+          false
+        ],
+        "use_hf": [
+          false,
+          false,
+          false
+        ],
+        "use_u_comp": [
+          false,
+          false,
+          false
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "fusion_signature_deploy": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          false,
+          false,
+          false
+        ],
+        "use_hf": [
+          false,
+          false,
+          false
+        ],
+        "use_u_comp": [
+          false,
+          false,
+          false
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "thop": {
+        "gmacs": 17.1985,
+        "gflops_2x": 34.3969,
+        "params_m": 16.3353
+      }
+    },
+    "FLIR_Concat-1x1": {
+      "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_flir_rgbt_concat.yml",
+      "input_shape": [
+        1,
+        6,
+        640,
+        640
+      ],
+      "scope": "deploy_model_forward_only_excludes_postprocessor_and_io",
+      "train_params": 14829501,
+      "train_params_m": 14.8295,
+      "deploy_params": 14784693,
+      "deploy_params_m": 14.7847,
+      "total_flops_flopcounter": 35365721600,
+      "gflops_flopcounter": 35.3657,
+      "gmacs_half_flopcounter": 17.6829,
+      "fusion_signature_train": {
+        "num_fusion_blocks": 0,
+        "use_u_mod": [],
+        "use_hf": [],
+        "use_u_comp": [],
+        "use_global": []
+      },
+      "fusion_signature_deploy": {
+        "num_fusion_blocks": 0,
+        "use_u_mod": [],
+        "use_hf": [],
+        "use_u_comp": [],
+        "use_global": []
+      },
+      "thop": {
+        "gmacs": 17.864,
+        "gflops_2x": 35.728,
+        "params_m": 14.7847
+      }
+    },
+    "FLIR_U-BRGF_Final": {
+      "config": "<DEIM_ROOT>/configs/deim_dfine/deim_hgnetv2_s_flir_ubrgf_final.yml",
+      "input_shape": [
+        1,
+        6,
+        640,
+        640
+      ],
+      "scope": "deploy_model_forward_only_excludes_postprocessor_and_io",
+      "train_params": 14942851,
+      "train_params_m": 14.9429,
+      "deploy_params": 14898043,
+      "deploy_params_m": 14.898,
+      "total_flops_flopcounter": 35564582400,
+      "gflops_flopcounter": 35.5646,
+      "gmacs_half_flopcounter": 17.7823,
+      "fusion_signature_train": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          true,
+          true,
+          true
+        ],
+        "use_hf": [
+          true,
+          true,
+          true
+        ],
+        "use_u_comp": [
+          true,
+          true,
+          true
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "fusion_signature_deploy": {
+        "num_fusion_blocks": 3,
+        "use_u_mod": [
+          true,
+          true,
+          true
+        ],
+        "use_hf": [
+          true,
+          true,
+          true
+        ],
+        "use_u_comp": [
+          true,
+          true,
+          true
+        ],
+        "use_global": [
+          false,
+          false,
+          false
+        ]
+      },
+      "thop": {
+        "gmacs": 17.9978,
+        "gflops_2x": 35.9957,
+        "params_m": 14.898
+      }
+    }
+  }
+}
